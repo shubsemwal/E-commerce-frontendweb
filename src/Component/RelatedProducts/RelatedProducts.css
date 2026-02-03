@@ -20,6 +20,6 @@
 .related-productitem{
     margin-top: 50px;
     gap: 30px;
-    display: flex;
-    
+    display: grid;
+    margin-bottom: 120px;
 }

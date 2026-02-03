@@ -43,6 +43,7 @@
     display: flex;
     align-items: center;
     gap: 50px;
+    margin-bottom: 30px;
 
 }
 .nav-login-cart button{
@@ -59,21 +60,30 @@
 .nav-login-cart button:active{
     background-color: grey;
 }
-.nav-cart-count{
-    width: 22px;
-    height: 22px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: 41px;
-    margin-top:  -69px;
-    margin-bottom: 15px;
-    background-color: red;
-    color: yellow;
-    border-radius: 20px;
-    font-weight: 800;
-    font-size: 15px;
+.nav-cart-count {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: -65px;   /* laptop */
+  margin-top: -22px;    /* laptop */
+  margin-bottom: 15px;
+  background-color: red;
+  color: yellow;
+  border-radius: 20px;
+  font-weight: 800;
+  font-size: 15px;
 }
+
+/* Mobile only */
+@media (max-width: 768px) {
+  .nav-cart-count {
+    margin-left: 41px;   /* mobile */
+    margin-top: -69px;   /* mobile */
+  }
+}
+
 @media (max-width: 600px) {
     .navbar {
         flex-direction: column;

@@ -1,5 +1,6 @@
 import React, { useContext } from 'react'
 import './LoginSignup.css';
+import './ShopCategory.css';
 
 import  {ShopContext}  from '../Context/ShopContext.jsx'
 import dropdown_icon from '../Component/Assets/dropdown_icon.png'

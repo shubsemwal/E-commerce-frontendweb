@@ -73,7 +73,7 @@
 
 @media (max-width: 600px) {
   .loginsignup {
-    padding: 40px 20px;
+    padding: 155px 20px;
   }
 
   .loginsignup-container {
@@ -89,6 +89,8 @@
   .loginsignup-container button {
     height: 60px;
     font-size: 20px;
+    width: 341px;
+    margin: 2px;
   }
 
   .loginsignup-login {
